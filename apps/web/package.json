@@ -8,14 +8,21 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.500.0",
+    "@uploadkit/db": "workspace:*",
+    "bcryptjs": "^2.4.3",
+    "drizzle-orm": "^0.36.4",
     "next": "14.1.0",
+    "next-auth": "5.0.0-beta.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "next-auth": "^4.24.5",
-    "zod": "^3.22.4",
-    "@uploadkit/db": "workspace:*"
+    "resend": "^3.1.0",
+    "sharp": "^0.33.2",
+    "stripe": "^14.14.0",
+    "zod": "^3.22.4"
   },
   "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20.11.0",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",

@@ -1,8 +1,11 @@
 {
   "name": "@uploadkit/widget",
   "version": "0.0.1",
+  "main": "dist/widget.esm.js",
   "scripts": {
-    "build": "esbuild src/index.ts --bundle --minify --format=iife --global-name=UploadKit --outfile=dist/widget.js"
+    "build": "node build.js",
+    "build:iife": "esbuild src/index.ts --bundle --minify --format=iife --global-name=UploadKit --outfile=dist/widget.js",
+    "build:esm": "esbuild src/index.ts --bundle --minify --format=esm --outfile=dist/widget.esm.js"
   },
   "devDependencies": {
     "esbuild": "^0.20.0",
