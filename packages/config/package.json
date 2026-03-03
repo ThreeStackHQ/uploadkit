@@ -1,0 +1,8 @@
+{
+  "name": "@uploadkit/config",
+  "version": "0.0.1",
+  "exports": {
+    "./tailwind": "./tailwind.config.ts",
+    "./tsconfig": "./tsconfig.json"
+  }
+}
